@@ -13,8 +13,8 @@ from datetime import datetime
 
 
 
-RAZORPAY_KEY_ID ='rzp_test_SdTWYyzys8e6Zq'
-RAZORPAY_KEY_SECRET = 'SsjpBTteSJl17Va53IFlk2sC'
+RAZORPAY_KEY_ID ='YOUR_KEY_ID'
+RAZORPAY_KEY_SECRET = 'YOUR-KEY'
 
 razorpay_client = razorpay.Client(auth=(RAZORPAY_KEY_ID, RAZORPAY_KEY_SECRET))
 
@@ -43,7 +43,7 @@ def process_voice(request):
             print("User said:", transcript)
             
             openai_client = OpenAI(
-                api_key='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',
+                api_key='YOUR_GROQ_API_KEY',
                 base_url="https://api.groq.com/openai/v1",
             )
             
